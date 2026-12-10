@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v1",
+  "name": "canis-lupus-familiaris-border-collie",
+  "domain": "biosphere",
+  "fiction": false,
+  "quality_profile": "production16",
+  "entry_source": "source/canis-lupus-familiaris-border-collie.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml"
+}

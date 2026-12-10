@@ -1,0 +1,25 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Canis lupus familiaris" ;
+    dwc:vernacularName "Border Collie, short coat" ;
+    dwc:family "Canidae" ;
+    dwc:order "Carnivora" ;
+    ecopunk:domesticationStatus "companion" ;
+    ecopunk:adultWithersM "0.51"^^xsd:double ;
+    ecopunk:adultLengthM "0.58"^^xsd:double ;
+    ecopunk:adultMassKg "19.0"^^xsd:double ;
+    ecopunk:coreBodyTempC "38.5"^^xsd:double ;
+    ecopunk:note "Companion twin Buddy. Not the dingo concept canis-dingo. ALA name matching may fold the dog binomial onto Canis familiaris and return a dingo vernacular; rigging stays the short-coated Border Collie figures." .
+
+<https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie> ecopunk:hasAffordance <https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#trigger_companion_follow> ,
+    <https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#trigger_board_vehicle_socket> ,
+    <https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#trigger_camp_settle> ,
+    <https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#trigger_herding_eye_crouch> ,
+    <https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#trigger_greet_visitor> .
+<https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie> ecopunk:hasSocket <https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#socket_collar_tag> ,
+    <https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#socket_vehicle_seat_anchor> ,
+    <https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#socket_eye_gaze_origin> .

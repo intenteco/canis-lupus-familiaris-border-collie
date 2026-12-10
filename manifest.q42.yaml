@@ -1,0 +1,43 @@
+schema: "yaml-ld-q42/v2"
+"@context":
+  "@vocab": "https://qualiadb.org/schema/q42#"
+  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  dct: "http://purl.org/dc/terms/"
+"@id": "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie"
+"@type":
+  - "HypermediaAssetManifest"
+  - "SpeciesEmbodiment"
+  - "ecopunk:TaxonEmbodiment"
+schema_version: "yaml-ld-q42/v2"
+name: "canis-lupus-familiaris-border-collie"
+slug: "canis-lupus-familiaris-border-collie"
+title: "Buddy — short-coated Border Collie companion twin"
+domain: "biosphere"
+domestication_status: "companion"
+fiction: false
+export_ai_tools: true
+quality_profile: "production16"
+dct:creator: "Timothy Charles Holborn"
+dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+human_rights_governance:
+  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  moral_rights_protected: true
+dimensions_si:
+  adult_withers_m: 0.51
+  body_length_m: 0.58
+  adult_mass_kg: 19.0
+  posed_crouch_back_m: 0.436
+multiscale_strata:
+  L0: "paw_contact_and_pasture_horizon_m64"
+  L0_Continuum: "paw_contact_and_pasture_horizon_m64"
+  L1: "skl2_32_joint_quadruped_rig"
+  L2: "pant_smile_ear_and_breath_mrp1"
+  L3: "keratin_coat_and_collar_pigment"
+  L4: "myocyte_and_mechanoreceptor_afferents"
+  L5: "companion_proxemics_and_vehicle_sockets"
+  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_bioelectric_emf"
+artifacts:
+  hmc: "dist/canis-lupus-familiaris-border-collie.hmc"
+  primary_10d: "dist/canis-lupus-familiaris-border-collie-pbr.10d"
+  gtop_q42: "dist/canis-lupus-familiaris-border-collie-gtop.q42"
+  lore_q42: "dist/taxon.q42"

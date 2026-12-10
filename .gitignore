@@ -1,0 +1,13 @@
+# Synth local secrets and scratch
+.synth/secrets.json
+.synth/secrets.*.json
+.synth/inbox/
+*.key
+*.pem
+*.hex
+.tmp/
+scratch/
+__pycache__/
+*.tmp
+*.pyc
+target/

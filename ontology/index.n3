@@ -1,0 +1,17 @@
+@prefix qualia: <https://qualiadb.org/ontology/> .
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie>
+    a ecopunk:TaxonEmbodiment ;
+    dct:title "Canis lupus familiaris — short-coated Border Collie companion twin Buddy" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    ecopunk:domesticationStatus "companion" ;
+    qualia:stratumL0 "paw_contact_and_pasture_horizon_m64" ;
+    qualia:stratumL1 "skl2_32_joint_quadruped_rig" ;
+    qualia:stratumL2 "pant_smile_ear_and_breath_mrp1" ;
+    qualia:stratumL3 "keratin_coat_and_collar_pigment" ;
+    qualia:stratumL4 "myocyte_and_mechanoreceptor_afferents" ;
+    qualia:stratumL5 "companion_proxemics_and_vehicle_sockets" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_photonic_pbr_and_bioelectric_emf" .
