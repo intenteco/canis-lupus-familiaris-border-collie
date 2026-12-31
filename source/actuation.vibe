@@ -15,7 +15,7 @@ pure fn on_spawn(terrain_y: f64, terrain_slope_x: f64, sex_morph_index: f64, age
         developmental_scale: scale,
         mechanism_state: "BuddyHerdingCrouch",
         non_violent: true,
-        entity_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie"
+        entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie"
     };
 }
 
@@ -65,7 +65,7 @@ pure fn on_macro(macro_id: f64, time_of_day_01: f64) {
 
 pure fn summarize_observation(satiety_01: f64, proximity_m: f64) {
     return {
-        taxon_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie",
+        taxon_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie",
         domestication_status: "companion",
         satiety_01: clamp(satiety_01, 0.0, 1.0),
         proximity_m: proximity_m,
@@ -79,3 +79,9 @@ let sample_tick = on_tick(0.0, 0.8, 0.2, 1.0);
 let sample_trigger = on_trigger(4.0, 8.0);
 let sample_macro = on_macro(1.0, 0.78);
 let sample_summary = summarize_observation(0.8, 6.0);
+
+let host_dispatch = capability.invoke("biosphere.fauna.step_kinematics", {
+    entity_iri: "https://ns.civics.au/entity/taxa/canis-lupus-familiaris-border-collie",
+    asset_class: "fauna",
+    state: sample_spawn
+});

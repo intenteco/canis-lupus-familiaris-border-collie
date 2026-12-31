@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie",
   "slug": "canis-lupus-familiaris-border-collie",
   "title": "Buddy \u2014 short-coated Border Collie companion twin",
   "source_repo": "eco-intent",
@@ -239,15 +239,15 @@
       },
       {
         "id": "socket_collar_tag",
-        "affordance_iri": "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#socket_collar_tag"
+        "affordance_iri": "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#socket_collar_tag"
       },
       {
         "id": "socket_vehicle_seat_anchor",
-        "affordance_iri": "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#socket_vehicle_seat_anchor"
+        "affordance_iri": "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#socket_vehicle_seat_anchor"
       },
       {
         "id": "socket_eye_gaze_origin",
-        "affordance_iri": "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#socket_eye_gaze_origin"
+        "affordance_iri": "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#socket_eye_gaze_origin"
       }
     ],
     "state_machine": {

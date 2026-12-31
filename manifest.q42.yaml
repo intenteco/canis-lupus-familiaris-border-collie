@@ -1,9 +1,9 @@
 schema: "yaml-ld-q42/v2"
 "@context":
-  "@vocab": "https://qualiadb.org/schema/q42#"
-  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  "@vocab": "https://ns.civics.au/qualiadb/schema/q42#"
+  ecopunk: "https://ns.civics.au/ecopunk/ontology/biosphere#"
   dct: "http://purl.org/dc/terms/"
-"@id": "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie"
 "@type":
   - "HypermediaAssetManifest"
   - "SpeciesEmbodiment"
@@ -18,7 +18,7 @@ fiction: false
 export_ai_tools: true
 quality_profile: "production16"
 dct:creator: "Timothy Charles Holborn"
-dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+dct:license: "CC-BY-NC-ND-4.0"
 human_rights_governance:
   agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
   moral_rights_protected: true
@@ -51,3 +51,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:ff2bce5b79b0f3e7ee3692fed44a2cf1f9b058dfdcb616b06beaabe2866e1c44"
   pre_upgrade_sha256: "ff2bce5b79b0f3e7ee3692fed44a2cf1f9b058dfdcb616b06beaabe2866e1c44"
+
+spatial_boundaries:
+  aabb_min_m: [-0.134, -0.0024, -0.5736]
+  aabb_max_m: [0.134, 0.4563, 0.6846]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

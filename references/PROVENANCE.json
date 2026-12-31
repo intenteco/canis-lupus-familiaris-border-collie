@@ -2,7 +2,7 @@
   "schema": "qualia.source-asset-provenance/v1",
   "subject": "Buddy (Short-Haired Border Collie Companion Twin)",
   "did": "did:q42:companion:buddy",
-  "target_repo": "C:/github/eco-intent/canis-lupus-familiaris-border-collie",
+  "target_repo": "<workspace>/eco-intent/canis-lupus-familiaris-border-collie",
   "creator": "Timothy Charles Holborn",
   "spdx_license": "CC-BY-NC-ND-4.0",
   "human_rights_governance": "UDHR Article 27(2) / ICESCR Article 15(1)(c) & Permissive Commons",

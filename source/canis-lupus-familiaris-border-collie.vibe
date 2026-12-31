@@ -123,44 +123,44 @@ let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     normal_map: surface_pbr_set.normal,
     orm_map: surface_pbr_set.orm,
     albedo: surface_maps.colour,
-    entity_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie",
+    entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie",
     topology: true,
     spatial_index: true
 });
 
 let buddy_joints = [
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", swing_twist_rad: [0.40, 0.40, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.100, segment_mass_kg: 3.20, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_lumbar", parent: 0, swing_twist_rad: [0.45, 0.45, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.120, segment_mass_kg: 2.40, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_thoracic_ribcage", parent: 1, swing_twist_rad: [0.35, 0.35, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.160, segment_mass_kg: 3.60, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_cervical_neck", parent: 2, swing_twist_rad: [0.70, 0.70, -0.55, 0.55], solver_regime: 0, bone_length_m: 0.100, segment_mass_kg: 1.10, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_cranium", parent: 3, swing_twist_rad: [0.50, 0.50, -0.40, 0.40], solver_regime: 0, bone_length_m: 0.100, segment_mass_kg: 1.40, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_mandible_jaw", parent: 4, swing_twist_rad: [0.15, 0.70, -0.20, 0.20], solver_regime: 0, bone_length_m: 0.060, segment_mass_kg: 0.35, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tongue", parent: 5, swing_twist_rad: [0.30, 0.30, -0.20, 0.20], solver_regime: 0, bone_length_m: 0.040, segment_mass_kg: 0.08, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_l_base", parent: 4, swing_twist_rad: [0.80, 0.80, -0.60, 0.60], solver_regime: 1, bone_length_m: 0.040, segment_mass_kg: 0.04, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_l_tip", parent: 7, swing_twist_rad: [0.90, 0.50, -0.40, 0.40], solver_regime: 1, bone_length_m: 0.040, segment_mass_kg: 0.03, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_r_base", parent: 4, swing_twist_rad: [0.80, 0.80, -0.60, 0.60], solver_regime: 1, bone_length_m: 0.040, segment_mass_kg: 0.04, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_r_tip", parent: 9, swing_twist_rad: [0.90, 0.50, -0.40, 0.40], solver_regime: 1, bone_length_m: 0.040, segment_mass_kg: 0.03, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_1", parent: 0, swing_twist_rad: [0.70, 0.70, -0.50, 0.50], solver_regime: 1, bone_length_m: 0.080, segment_mass_kg: 0.22, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_2", parent: 11, swing_twist_rad: [0.70, 0.70, -0.50, 0.50], solver_regime: 1, bone_length_m: 0.080, segment_mass_kg: 0.18, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_3", parent: 12, swing_twist_rad: [0.65, 0.65, -0.45, 0.45], solver_regime: 1, bone_length_m: 0.080, segment_mass_kg: 0.16, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_4", parent: 13, swing_twist_rad: [0.65, 0.65, -0.45, 0.45], solver_regime: 1, bone_length_m: 0.070, segment_mass_kg: 0.14, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_5", parent: 14, swing_twist_rad: [0.60, 0.60, -0.40, 0.40], solver_regime: 1, bone_length_m: 0.060, segment_mass_kg: 0.12, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_scapula_fl", parent: 2, swing_twist_rad: [0.80, 0.60, -0.40, 0.40], solver_regime: 0, bone_length_m: 0.080, segment_mass_kg: 0.40, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_humerus_fl", parent: 16, swing_twist_rad: [1.20, 0.40, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.100, segment_mass_kg: 0.38, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_radius_fl", parent: 17, swing_twist_rad: [0.20, 1.10, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.110, segment_mass_kg: 0.32, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_fl", parent: 18, swing_twist_rad: [0.40, 0.50, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.060, segment_mass_kg: 0.18, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_scapula_fr", parent: 2, swing_twist_rad: [0.80, 0.60, -0.40, 0.40], solver_regime: 0, bone_length_m: 0.080, segment_mass_kg: 0.40, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_humerus_fr", parent: 20, swing_twist_rad: [1.20, 0.40, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.100, segment_mass_kg: 0.38, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_radius_fr", parent: 21, swing_twist_rad: [0.20, 1.10, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.110, segment_mass_kg: 0.32, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_fr", parent: 22, swing_twist_rad: [0.40, 0.50, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.060, segment_mass_kg: 0.18, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_hip_hl", parent: 0, swing_twist_rad: [0.90, 0.50, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.080, segment_mass_kg: 0.42, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_femur_hl", parent: 24, swing_twist_rad: [1.10, 0.30, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.120, segment_mass_kg: 0.48, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tibia_hl", parent: 25, swing_twist_rad: [0.20, 1.20, -0.20, 0.20], solver_regime: 0, bone_length_m: 0.120, segment_mass_kg: 0.36, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_hl", parent: 26, swing_twist_rad: [0.50, 0.60, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.070, segment_mass_kg: 0.20, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_hip_hr", parent: 0, swing_twist_rad: [0.90, 0.50, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.080, segment_mass_kg: 0.42, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_femur_hr", parent: 28, swing_twist_rad: [1.10, 0.30, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.120, segment_mass_kg: 0.48, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tibia_hr", parent: 29, swing_twist_rad: [0.20, 1.20, -0.20, 0.20], solver_regime: 0, bone_length_m: 0.120, segment_mass_kg: 0.36, epistemic_tier: 1, confidence_q8: 236 },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_hr", parent: 30, swing_twist_rad: [0.50, 0.60, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.070, segment_mass_kg: 0.20, epistemic_tier: 1, confidence_q8: 236 }
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", swing_twist_rad: [0.40, 0.40, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.100, segment_mass_kg: 3.20, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_lumbar", parent: 0, swing_twist_rad: [0.45, 0.45, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.120, segment_mass_kg: 2.40, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_thoracic_ribcage", parent: 1, swing_twist_rad: [0.35, 0.35, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.160, segment_mass_kg: 3.60, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_cervical_neck", parent: 2, swing_twist_rad: [0.70, 0.70, -0.55, 0.55], solver_regime: 0, bone_length_m: 0.100, segment_mass_kg: 1.10, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_cranium", parent: 3, swing_twist_rad: [0.50, 0.50, -0.40, 0.40], solver_regime: 0, bone_length_m: 0.100, segment_mass_kg: 1.40, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_mandible_jaw", parent: 4, swing_twist_rad: [0.15, 0.70, -0.20, 0.20], solver_regime: 0, bone_length_m: 0.060, segment_mass_kg: 0.35, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tongue", parent: 5, swing_twist_rad: [0.30, 0.30, -0.20, 0.20], solver_regime: 0, bone_length_m: 0.040, segment_mass_kg: 0.08, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_l_base", parent: 4, swing_twist_rad: [0.80, 0.80, -0.60, 0.60], solver_regime: 1, bone_length_m: 0.040, segment_mass_kg: 0.04, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_l_tip", parent: 7, swing_twist_rad: [0.90, 0.50, -0.40, 0.40], solver_regime: 1, bone_length_m: 0.040, segment_mass_kg: 0.03, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_r_base", parent: 4, swing_twist_rad: [0.80, 0.80, -0.60, 0.60], solver_regime: 1, bone_length_m: 0.040, segment_mass_kg: 0.04, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_r_tip", parent: 9, swing_twist_rad: [0.90, 0.50, -0.40, 0.40], solver_regime: 1, bone_length_m: 0.040, segment_mass_kg: 0.03, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_1", parent: 0, swing_twist_rad: [0.70, 0.70, -0.50, 0.50], solver_regime: 1, bone_length_m: 0.080, segment_mass_kg: 0.22, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_2", parent: 11, swing_twist_rad: [0.70, 0.70, -0.50, 0.50], solver_regime: 1, bone_length_m: 0.080, segment_mass_kg: 0.18, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_3", parent: 12, swing_twist_rad: [0.65, 0.65, -0.45, 0.45], solver_regime: 1, bone_length_m: 0.080, segment_mass_kg: 0.16, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_4", parent: 13, swing_twist_rad: [0.65, 0.65, -0.45, 0.45], solver_regime: 1, bone_length_m: 0.070, segment_mass_kg: 0.14, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_5", parent: 14, swing_twist_rad: [0.60, 0.60, -0.40, 0.40], solver_regime: 1, bone_length_m: 0.060, segment_mass_kg: 0.12, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_scapula_fl", parent: 2, swing_twist_rad: [0.80, 0.60, -0.40, 0.40], solver_regime: 0, bone_length_m: 0.080, segment_mass_kg: 0.40, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_humerus_fl", parent: 16, swing_twist_rad: [1.20, 0.40, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.100, segment_mass_kg: 0.38, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_radius_fl", parent: 17, swing_twist_rad: [0.20, 1.10, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.110, segment_mass_kg: 0.32, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_fl", parent: 18, swing_twist_rad: [0.40, 0.50, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.060, segment_mass_kg: 0.18, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_scapula_fr", parent: 2, swing_twist_rad: [0.80, 0.60, -0.40, 0.40], solver_regime: 0, bone_length_m: 0.080, segment_mass_kg: 0.40, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_humerus_fr", parent: 20, swing_twist_rad: [1.20, 0.40, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.100, segment_mass_kg: 0.38, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_radius_fr", parent: 21, swing_twist_rad: [0.20, 1.10, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.110, segment_mass_kg: 0.32, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_fr", parent: 22, swing_twist_rad: [0.40, 0.50, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.060, segment_mass_kg: 0.18, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_hip_hl", parent: 0, swing_twist_rad: [0.90, 0.50, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.080, segment_mass_kg: 0.42, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_femur_hl", parent: 24, swing_twist_rad: [1.10, 0.30, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.120, segment_mass_kg: 0.48, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tibia_hl", parent: 25, swing_twist_rad: [0.20, 1.20, -0.20, 0.20], solver_regime: 0, bone_length_m: 0.120, segment_mass_kg: 0.36, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_hl", parent: 26, swing_twist_rad: [0.50, 0.60, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.070, segment_mass_kg: 0.20, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_hip_hr", parent: 0, swing_twist_rad: [0.90, 0.50, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.080, segment_mass_kg: 0.42, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_femur_hr", parent: 28, swing_twist_rad: [1.10, 0.30, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.120, segment_mass_kg: 0.48, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tibia_hr", parent: 29, swing_twist_rad: [0.20, 1.20, -0.20, 0.20], solver_regime: 0, bone_length_m: 0.120, segment_mass_kg: 0.36, epistemic_tier: 1, confidence_q8: 236 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_hr", parent: 30, swing_twist_rad: [0.50, 0.60, -0.30, 0.30], solver_regime: 0, bone_length_m: 0.070, segment_mass_kg: 0.20, epistemic_tier: 1, confidence_q8: 236 }
 ];
 let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
     source: pbr_base,
@@ -168,55 +168,55 @@ let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
 });
 
 let rig_binds = [
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", world_position_m: [0.0000, 0.2400, -0.1200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_lumbar", world_position_m: [0.0000, 0.2550, -0.0200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_thoracic_ribcage", world_position_m: [0.0000, 0.2900, 0.1400], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_cervical_neck", world_position_m: [0.0000, 0.3100, 0.3000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_cranium", world_position_m: [0.0000, 0.3500, 0.4300], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_mandible_jaw", world_position_m: [0.0000, 0.2800, 0.5000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tongue", world_position_m: [0.0000, 0.2600, 0.5200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_l_base", world_position_m: [-0.0500, 0.3900, 0.4000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_l_tip", world_position_m: [-0.1100, 0.4200, 0.3600], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_r_base", world_position_m: [0.0500, 0.3900, 0.4000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_r_tip", world_position_m: [0.1100, 0.4200, 0.3600], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_1", world_position_m: [0.0000, 0.2300, -0.2200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_2", world_position_m: [0.0000, 0.2500, -0.3000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_3", world_position_m: [0.0000, 0.2700, -0.3800], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_4", world_position_m: [0.0000, 0.2500, -0.4600], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_5", world_position_m: [0.0000, 0.2300, -0.5300], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_scapula_fl", world_position_m: [-0.0600, 0.2600, 0.2000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_humerus_fl", world_position_m: [-0.0660, 0.1800, 0.2800], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_radius_fl", world_position_m: [-0.0720, 0.0900, 0.3600], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_fl", world_position_m: [-0.0740, 0.0200, 0.4500], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_scapula_fr", world_position_m: [0.0600, 0.2600, 0.2000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_humerus_fr", world_position_m: [0.0660, 0.1800, 0.2800], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_radius_fr", world_position_m: [0.0720, 0.0900, 0.3600], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_fr", world_position_m: [0.0740, 0.0200, 0.4500], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_hip_hl", world_position_m: [-0.0550, 0.2300, -0.1400], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_femur_hl", world_position_m: [-0.0700, 0.1600, -0.0400], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tibia_hl", world_position_m: [-0.0600, 0.0800, -0.1200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_hl", world_position_m: [-0.0520, 0.0200, -0.1900], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_hip_hr", world_position_m: [0.0550, 0.2300, -0.1400], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_femur_hr", world_position_m: [0.0700, 0.1600, -0.0400], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_tibia_hr", world_position_m: [0.0600, 0.0800, -0.1200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_hr", world_position_m: [0.0520, 0.0200, -0.1900], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", world_position_m: [0.0000, 0.2400, -0.1200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_lumbar", world_position_m: [0.0000, 0.2550, -0.0200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_thoracic_ribcage", world_position_m: [0.0000, 0.2900, 0.1400], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_cervical_neck", world_position_m: [0.0000, 0.3100, 0.3000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_cranium", world_position_m: [0.0000, 0.3500, 0.4300], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_mandible_jaw", world_position_m: [0.0000, 0.2800, 0.5000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tongue", world_position_m: [0.0000, 0.2600, 0.5200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_l_base", world_position_m: [-0.0500, 0.3900, 0.4000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_l_tip", world_position_m: [-0.1100, 0.4200, 0.3600], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_r_base", world_position_m: [0.0500, 0.3900, 0.4000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_ear_r_tip", world_position_m: [0.1100, 0.4200, 0.3600], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_1", world_position_m: [0.0000, 0.2300, -0.2200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_2", world_position_m: [0.0000, 0.2500, -0.3000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_3", world_position_m: [0.0000, 0.2700, -0.3800], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_4", world_position_m: [0.0000, 0.2500, -0.4600], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tail_5", world_position_m: [0.0000, 0.2300, -0.5300], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_scapula_fl", world_position_m: [-0.0600, 0.2600, 0.2000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_humerus_fl", world_position_m: [-0.0660, 0.1800, 0.2800], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_radius_fl", world_position_m: [-0.0720, 0.0900, 0.3600], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_fl", world_position_m: [-0.0740, 0.0200, 0.4500], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_scapula_fr", world_position_m: [0.0600, 0.2600, 0.2000], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_humerus_fr", world_position_m: [0.0660, 0.1800, 0.2800], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_radius_fr", world_position_m: [0.0720, 0.0900, 0.3600], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_fr", world_position_m: [0.0740, 0.0200, 0.4500], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_hip_hl", world_position_m: [-0.0550, 0.2300, -0.1400], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_femur_hl", world_position_m: [-0.0700, 0.1600, -0.0400], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tibia_hl", world_position_m: [-0.0600, 0.0800, -0.1200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_hl", world_position_m: [-0.0520, 0.0200, -0.1900], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_hip_hr", world_position_m: [0.0550, 0.2300, -0.1400], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_femur_hr", world_position_m: [0.0700, 0.1600, -0.0400], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_tibia_hr", world_position_m: [0.0600, 0.0800, -0.1200], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_paw_hr", world_position_m: [0.0520, 0.0200, -0.1900], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
 ];
 
 let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 0.18, actor_group_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie"
+    falloff_m: 0.18, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie"
 });
 
 let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 0.18, actor_group_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie",
+    falloff_m: 0.18, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie",
     morph_targets: [
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#morph_HappySmilePant", deltas: [ { vertex: 0, position_m: [0.0, -0.012, 0.018] }, { vertex: 1, position_m: [0.0, -0.008, 0.016] } ] },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#morph_HerdingEyeLock", deltas: [ { vertex: 2, position_m: [0.0, -0.006, 0.004] }, { vertex: 3, position_m: [0.004, 0.0, 0.002] } ] },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#morph_EarAlertForward", deltas: [ { vertex: 4, position_m: [0.0, 0.012, 0.016] }, { vertex: 5, position_m: [0.0, 0.012, 0.016] } ] },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#morph_EarRelaxAirplane", deltas: [ { vertex: 6, position_m: [-0.010, -0.008, -0.004] }, { vertex: 7, position_m: [0.010, -0.008, -0.004] } ] },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#morph_sniff_nostril_flare", deltas: [ { vertex: 8, position_m: [-0.003, 0.0, 0.004] }, { vertex: 9, position_m: [0.003, 0.0, 0.004] } ] },
-        { iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#morph_breath_ribcage_expand", deltas: [ { vertex: 10, position_m: [0.008, 0.010, 0.0] }, { vertex: 11, position_m: [-0.008, 0.010, 0.0] } ] }
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#morph_HappySmilePant", deltas: [ { vertex: 0, position_m: [0.0, -0.012, 0.018] }, { vertex: 1, position_m: [0.0, -0.008, 0.016] } ] },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#morph_HerdingEyeLock", deltas: [ { vertex: 2, position_m: [0.0, -0.006, 0.004] }, { vertex: 3, position_m: [0.004, 0.0, 0.002] } ] },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#morph_EarAlertForward", deltas: [ { vertex: 4, position_m: [0.0, 0.012, 0.016] }, { vertex: 5, position_m: [0.0, 0.012, 0.016] } ] },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#morph_EarRelaxAirplane", deltas: [ { vertex: 6, position_m: [-0.010, -0.008, -0.004] }, { vertex: 7, position_m: [0.010, -0.008, -0.004] } ] },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#morph_sniff_nostril_flare", deltas: [ { vertex: 8, position_m: [-0.003, 0.0, 0.004] }, { vertex: 9, position_m: [0.003, 0.0, 0.004] } ] },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#morph_breath_ribcage_expand", deltas: [ { vertex: 10, position_m: [0.008, 0.010, 0.0] }, { vertex: 11, position_m: [-0.008, 0.010, 0.0] } ] }
     ]
 });
 
@@ -280,7 +280,7 @@ let ear_spring = capability.invoke("hypermedia.kinetics.interpolate_motor_fti", 
 
 let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
     source: skl2.container_10d,
-    taxon_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie",
+    taxon_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie",
     envelope: { length_m: [0.40, 1.90], width_m: [0.12, 0.80], height_m: [0.20, 0.90], mass_kg: [8.0, 28.0] },
     frame_mass_kg: 19.0,
     phenotypes: [
@@ -290,11 +290,11 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
     ],
     mode_count: 2,
     affordances: [
-        { action_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#trigger_companion_follow", anchor_joint_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", capability_iri: "https://ecopunk.org/ontology/biosphere#CompanionFollow", topic_iri: "https://ecopunk.org/topic/companion_proxemics", category: "physical" },
-        { action_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#trigger_board_vehicle_socket", anchor_joint_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", capability_iri: "https://ecopunk.org/ontology/biosphere#BoardVehicleSocket", topic_iri: "https://ecopunk.org/topic/companion_vehicle", category: "physical" },
-        { action_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#trigger_camp_settle", anchor_joint_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", capability_iri: "https://ecopunk.org/ontology/biosphere#CampSettle", topic_iri: "https://ecopunk.org/topic/companion_rest", category: "physical" },
-        { action_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#trigger_herding_eye_crouch", anchor_joint_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_cranium", capability_iri: "https://ecopunk.org/ontology/biosphere#HerdingEyeCrouch", topic_iri: "https://ecopunk.org/topic/companion_observation", category: "sensing" },
-        { action_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#trigger_greet_visitor", anchor_joint_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_cranium", capability_iri: "https://ecopunk.org/ontology/biosphere#FriendlyGreet", topic_iri: "https://ecopunk.org/topic/companion_greet", category: "sensing" }
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#trigger_companion_follow", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#CompanionFollow", topic_iri: "https://ns.civics.au/ecopunk/topic/companion_proxemics", category: "physical" },
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#trigger_board_vehicle_socket", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#BoardVehicleSocket", topic_iri: "https://ns.civics.au/ecopunk/topic/companion_vehicle", category: "physical" },
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#trigger_camp_settle", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#CampSettle", topic_iri: "https://ns.civics.au/ecopunk/topic/companion_rest", category: "physical" },
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#trigger_herding_eye_crouch", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_cranium", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#HerdingEyeCrouch", topic_iri: "https://ns.civics.au/ecopunk/topic/companion_observation", category: "sensing" },
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#trigger_greet_visitor", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_cranium", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#FriendlyGreet", topic_iri: "https://ns.civics.au/ecopunk/topic/companion_greet", category: "sensing" }
     ],
     developmental_keyframes: [
         { age_days: 1.0, stage: 0, crown_scale: 0.18, trunk_scale: 0.18, lai_multiplier: 0.10 },
@@ -306,33 +306,33 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
 });
 
 let gtop_frame = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 3600, max_error: 0.08 });
-let gtop_pbr = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: gtop_frame, entity_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#gtop_proxy", topology: true, spatial_index: true });
+let gtop_pbr = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: gtop_frame, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#gtop_proxy", topology: true, spatial_index: true });
 let gtop_skl = capability.invoke("hypermedia.kinetics.compile_skl2_rig", { source: gtop_pbr, joints: buddy_joints });
 let gtop_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: gtop_skl.container_10d, rig: gtop_skl.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 0.18, actor_group_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie"
+    falloff_m: 0.18, actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#joint_pelvis_root", context_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie"
 });
 let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
     source: gtop_skin.mesh,
-    geometry_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#gtop",
+    geometry_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#gtop",
     metric_regime: "Euclidean",
     graphs: [
         {
-            graph_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#socket_collar_tag",
+            graph_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#socket_collar_tag",
             role: "SemanticOverlay",
             morphology: "DirectedMultigraph",
             anchors: [ { domain: "Vertex", cell_index: 0 } ],
             edges: []
         },
         {
-            graph_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#socket_vehicle_seat_anchor",
+            graph_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#socket_vehicle_seat_anchor",
             role: "SemanticOverlay",
             morphology: "DirectedMultigraph",
             anchors: [ { domain: "Vertex", cell_index: 1 } ],
             edges: []
         },
         {
-            graph_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#socket_eye_gaze_origin",
+            graph_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#socket_eye_gaze_origin",
             role: "SemanticOverlay",
             morphology: "DirectedMultigraph",
             anchors: [ { domain: "Vertex", cell_index: 2 } ],
@@ -343,8 +343,8 @@ let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs",
 
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 2800, max_error: 0.012 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 900, max_error: 0.028 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, entity_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#lod1", topology: true, spatial_index: true });
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, entity_iri: "https://ecopunk.org/entity/taxa/canis-lupus-familiaris-border-collie#lod2", topology: true, spatial_index: true });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/canis-lupus-familiaris-border-collie#lod2", topology: true, spatial_index: true });
 
 let substrate_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
     origin_lat_lon: [-35.30, 149.13], base_elevation_m: 570.0, grid_side: 16, record_mode: "strata",

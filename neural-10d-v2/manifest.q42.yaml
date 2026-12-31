@@ -1,4 +1,6 @@
 schema: yaml-ld-q42/v2
+"@context":
+  "@vocab": "https://ns.civics.au/qualiadb/core#"
 id: "urn:qualia:colab:colab-1796791935-d21e9c07"
 archetype_10d: "output-archetype.10d"
 provenance_n3: "output-provenance.n3"
