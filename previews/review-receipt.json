@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1491648,
-    "path": "\\\\?\\C:\\github\\eco-intent\\canis-lupus-familiaris-border-collie\\dist\\canis-lupus-familiaris-border-collie-pbr.10d",
+    "path": "canis-lupus-familiaris-border-collie/dist/canis-lupus-familiaris-border-collie-pbr.10d",
     "sha256": "16e7eecffef1262b51595c0c8c41caba79ab46c04b5da411943d2f853201f058"
   },
   "textures": {
     "asset_key": "outputs/canis-lupus-familiaris-border-collie-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\canis-lupus-familiaris-border-collie\\dist\\canis-lupus-familiaris-border-collie.hmc",
+    "hmc_path": "canis-lupus-familiaris-border-collie/dist/canis-lupus-familiaris-border-collie.hmc",
     "hmc_sha256": "1ec6b68276849afb1dc38ba6cef5d94e82ec31059284c2d7b7ba7d27d971146b",
     "requested": 2,
     "resident": 2
